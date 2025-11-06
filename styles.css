@@ -1,0 +1,86 @@
+/* Global */
+:root {
+  /* Colors */
+  --primaryColor: purple;
+  --secondaryColor: yellow;
+  --tetritaryColor: pink;
+
+  /* Spacing */
+  --smallSpace: 4px;
+  --mediumSpace: 8px;
+  --largeSpace: 16px;
+  /* Size */
+  --iconSize: 32px;
+}
+/* -- GENERAL -- */
+body {
+  margin: 0;
+  background-color: var(--primaryColor);
+}
+
+img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* -- HEADER -- */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--largeSpace);
+  border-bottom: var(--smallSpace) solid var(--tetritaryColor);
+  position: sticky;
+  top: 0;
+  background-color: var(--secondaryColor);
+}
+
+.logo {
+  height: var(--iconSize);
+  width: var(--iconSize);
+  background-color: var(--primaryColor);
+}
+
+/* NAV */
+.navList {
+  display: flex;
+  gap: var(--largeSpace);
+  list-style-type: none;
+  padding-inline-start: 0;
+}
+
+/* -- MAIN -- */
+.section {
+  min-height: 100vh;
+}
+
+/* HOME */
+.hero {
+}
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+}
+/* ABOUT */
+.about {
+}
+/* -- FOOTER -- */
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: var(--smallSpace) solid var(--primaryColor);
+  padding: var(--largeSpace);
+}
+
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--smallSpace);
+  color: var(--primaryColor);
+}
+
+/* -- MEDIA -- */

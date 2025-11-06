@@ -54,16 +54,24 @@ header {
 }
 
 /* HOME */
-.hero {
+.sectionHero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
-/* GALLERY */
-.gallery {
+/* GALLERi */
+.sectionGalleri {
   display: grid;
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr;
 }
 /* ABOUT */
-.about {
+.sectionAbout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 /* -- FOOTER -- */
 .footer {

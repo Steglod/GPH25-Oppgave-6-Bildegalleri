@@ -66,6 +66,38 @@ header {
   grid-template-columns: 1fr 1fr;
   grid-template-rows: 1fr 1fr 1fr;
 }
+
+.sectionGalleriSecondary {
+  display: grid;
+  grid-template-areas:
+  "figureOne figureTwo"
+  "figureThree figureFour"
+  "figureFive figureSix";
+}
+
+.figureOneSecondary {
+  grid-area: figureOne;
+}
+
+.figureTwoSecondary {
+  grid-area: figureTwo;
+}
+
+.figureThreeSecondary {
+  grid-area: figureThree;
+}
+
+.figureFourSecondary {
+  grid-area: figureFour;
+}
+
+.figureFiveSecondary {
+  grid-area: figureFive;
+}
+
+.figureSixSecondary {
+  grid-area: figureSix;
+}
 /* ABOUT */
 .sectionAbout {
   display: flex;
